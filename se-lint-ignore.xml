@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<se-lint-ignore>
-	<file path="book-4.xhtml">
-		<ignore code="s-045">
-			<reason>IHS is a Christogram, or monogram for the name of Jesus, standing for the first three Greek letters of his name, so it is an abbreviation but not an initialism or an acronym.</reason>
-		</ignore>
-	</file>
-</se-lint-ignore>
