@@ -40,12 +40,12 @@
 		<dc:subject id="subject-3">Americans -- Italy -- Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2007100752</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">DESCRIPTION</meta>
+		<meta property="schema:genre">Fiction</meta>
+		<meta property="schema:abstract">A young American travels to Rome and becomes associated with an influential group of aristocrats.</meta>
 		<dc:description>
 			LONG_DESCRIPTION
 		</dc:description>
-		<dc:language>en-GB</dc:language>
+		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/68105</dc:source>
 		<dc:source>PAGE_SCANS_URL</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
