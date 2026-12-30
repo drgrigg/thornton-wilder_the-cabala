@@ -43,7 +43,9 @@
 		<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:abstract">A young American travels to Rome and becomes associated with an influential group of aristocrats.</meta>
 		<dc:description>
-			LONG_DESCRIPTION
+			&lt;p&gt;&lt;i&gt;The Cabala&lt;/i&gt; was &lt;a href="https://standardebooks.org/ebooks/thornton-wilder"&gt;Thornton Wilder’s&lt;/a&gt; first novel, which is quite short.&lt;/p&gt;
+&lt;p&gt;The book is told from the point of view by a young American man arriving in Rome for the first time, about which city he has romantic and unrealistic notions. His friend, with whom he has been travelling, tells him about “The Cabala,” a group of rich and aristocratic people who are rumored to be highly influential in the city and in Italy generally. Eventually he meets some of these people and gradually enters into their affairs and disputes.&lt;/p&gt;
+&lt;p&gt;The book was inspired by the eight months Wilder stayed in Rome at the American Academy, as is is reflected in his dedication.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/68105</dc:source>
@@ -60,17 +62,18 @@
 		<link href="https://en.wikipedia.org/wiki/Thornton_Wilder" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79062874.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<meta property="role" refines="#author" scheme="marc:relators">ill</meta>		<dc:contributor id="artist">Bronisława Rychter-Janowska</dc:contributor>
+		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
+		<meta property="role" refines="#author" scheme="marc:relators">ill</meta>
+		<dc:contributor id="artist">Bronisława Rychter-Janowska</dc:contributor>
 		<meta property="file-as" refines="#artist">Rychter-Janowska, Bronisława</meta>
 		<link href="https://en.wikipedia.org/wiki/Bronisława_Janowska" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<link href="http://id.loc.gov/authorities/names/no2017057410" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">An Anonymous Volunteer</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Anonymous Volunteer, An</meta>
+		<dc:contributor id="transcriber-1">Anonymous</dc:contributor>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">David Grigg</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Grigg, David</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<link href="https://thegriggs.org/david/" refines="#producer-1" rel="schema:url"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
