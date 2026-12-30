@@ -7,8 +7,8 @@
   <identification>
     <creator type="composer">Composer / arranger</creator>
     <encoding>
-      <software>MuseScore Studio 4.7.4</software>
-      <encoding-date>2026-09-22</encoding-date>
+      <software>MuseScore Studio 4.7.6</software>
+      <encoding-date>2026-12-30</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
       <supports element="print" attribute="new-page" type="no"/>
